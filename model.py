@@ -1,7 +1,7 @@
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Conv2D, MaxPooling2D, Flatten, Dense, Dropout
 from tensorflow.keras.optimizers import Adam
-from config import IMAGE_SIZE, CLASSES   # ← this line is the fix
+from config import IMAGE_SIZE, CLASSES   
 
 def build_model():
     num_classes = len(CLASSES)
